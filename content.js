@@ -246,17 +246,60 @@ export const SITE_CONTENT = {
       "Prefieres seguir creyendo que el problema es el pan, las hormonas o la mala suerte antes que mirar lo evidente.",
     ],
   },
+  // Copiado a mano de la ficha de Amazon.es (todas las ediciones). No se
+  // actualiza solo: cuando cambien la nota o el número de valoraciones en
+  // Amazon, cambia "rating", "count" y "checkedOn" aquí.
   amazonReviews: {
+    rating: "5,0",
+    count: 5,
+    checkedOn: "2 de diciembre de 2026",
+    url: "https://amzn.eu/d/0cNucJey",
     items: [
       {
         title: "Un libro inspirador y diferente",
-        text: "Tengo ya unos añitos y siempre creí que cuidarme a esta edad era caminar un poco y comer ligero. Este libro me ha cambiado el chip: andar no es suficiente y lo que de verdad necesito es entrenar fuerza, justo lo que pensaba que “no era para mí”. Me tranquilizó que la parte de comida no sea una lista de prohibiciones, sino algo que una puede sostener en la vida real. Se agradece la honestidad: ni gurús ni milagros, solo explicaciones claras y con sentido. Llevo unas semanas entrenando y durmiendo mejor que en años. Si crees que a tu edad ya es tarde, te aseguro que no lo es.",
-        meta: "8 DE JUNIO DE 2026",
+        author: "Alicia E.",
+        date: "8 junio 2026",
+        format: "Tapa blanda",
+        verified: true,
+        text:
+          "Tengo ya unos añitos y siempre creí que cuidarme a esta edad era caminar un poco y comer ligero. Este libro me ha cambiado el chip. Entendí que andar no es suficiente y que lo que de verdad necesito es entrenar fuerza, justo lo que pensaba que \"no era para mí\". Me tranquilizó que hubiera un apartado pensado para las mujeres y nuestras etapas hormonales, y que la parte de comida no sea una lista de prohibiciones, sino algo que una puede sostener en la vida real. Se agradece la honestidad: ni gurús ni milagros, solo explicaciones claras y con sentido. Llevo unas semanas entrenando y durmiendo mejor que en años. Si crees que a tu edad ya es tarde, te aseguro que no lo es.",
       },
       {
         title: "Por fin alguien que no te vende humo",
-        text: "Llevo años leyendo sobre entrenamiento y nutrición, y casi todo se repite o quiere venderte algo. Este libro no: se nota que el autor no es coach ni influencer, separa muy bien lo que funciona del ruido, sin atajos ni fórmulas mágicas y sin demonizar alimentos. Lo mejor es que no va solo de pesas, trata mentalidad, entrenamiento, nutrición y sueño como un sistema, con criterio y mucho sentido común. El capítulo sobre expectativas y redes debería ser obligatorio, y el bloque de sueño ya me ha cambiado un par de hábitos esta misma semana. Si estás cansado de promesas y quieres algo que de verdad puedas sostener durante años, cómpralo.",
-        meta: "15 DE JUNIO DE 2026",
+        author: "Rubén",
+        date: "15 junio 2026",
+        format: "Tapa blanda",
+        verified: true,
+        text:
+          "Llevo años leyendo sobre entrenamiento y nutrición, y casi todo se repite o directamente quiere venderte algo. Este libro no. Se nota que el autor no es coach ni influencer: separa muy bien lo que funciona del ruido, sin atajos, sin fórmulas mágicas y sin demonizar alimentos. Lo mejor es que no va solo de pesas. Trata mentalidad, entrenamiento, nutrición y sueño como un sistema, con criterio y mucho sentido común. [...] Si estás cansado de promesas y quieres algo que de verdad puedas sostener durante años, cómpralo.",
+      },
+      {
+        title:
+          "Un plan integral para cuidar tu salud, tener una vida activa y sentirse con más energía y capacidad.",
+        author: "Cliente de Amazon",
+        date: "18 julio 2026",
+        format: "Versión Kindle",
+        verified: true,
+        text:
+          "Se trata de un planteamiento integral que te permitirá interiorizar los elementos principales para mantener en el tiempo un estilo de vida saludable, basado en el equilibrio entre actividad, ejercicio de fuerza y cardio, mentalidad, nutrición y sueño correctos. No es una tabla de ejercicios, no es un plan de dieta, no es una técnica de mindfulness; en este libro aprenderás a tener en cuenta los factores que debes cuidar para proteger tu salud y te aportará herramientas útiles para abordarlos.",
+      },
+      {
+        title: "El libro esencial para cambiar tu vida",
+        author: "Diana G.",
+        date: "4 agosto 2026",
+        format: "Versión Kindle",
+        verified: true,
+        text:
+          "Un libro genial. A todos los que estéis buscando un libro ameno y bien explicado con las bases del entrenamiento y nutrición, este es vuestro libro. [...] En resumen, si no sabes por dónde empezar y quieres cambiar tu vida, este es tu libro, no busques más, léelo y aplica todo lo que te resuene.",
+      },
+      {
+        title: "La constancia moldea tu vida",
+        author: "Cliente de Amazon",
+        date: "8 agosto 2026",
+        format: "Versión Kindle",
+        verified: true,
+        text:
+          "Lo importante que es poder mejorar tu salud, aunque estés montado en años, todavía estás a tiempo. Es un libro que te puede ayudar mucho en el estilo de de tu vida. El autor no es nutricionista pero explica muchas cuestiones que a nosotros nunca los médicos nos han hecho saber.",
       },
     ],
   },
